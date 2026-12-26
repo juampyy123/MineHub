@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
-        state: "Creado por @JUAMPYY",     // this is what people actually see
+        name: "Playing", // required by Discord API, not shown in the client
+        state: "MineHub 🩵",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
